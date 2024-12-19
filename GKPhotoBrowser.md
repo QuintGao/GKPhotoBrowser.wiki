@@ -1,4 +1,4 @@
-# GKPhotoBrowser是一个可高度自定义的图片、视频、livePhoto浏览器，功能强大易用
+GKPhotoBrowser是一个可高度自定义的图片、视频、livePhoto浏览器，功能强大易用
 
 ## 支持以下功能
 - [x] 支持图片、视频、livePhoto单个及混合浏览
